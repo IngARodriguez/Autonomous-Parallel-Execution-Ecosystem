@@ -1,0 +1,50 @@
+# Python build artefacts
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# Test / type-check caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# APEX runtime state — every run produces these; never commit
+.apex/
+.apex_*/
+*.apex-tmp
+.coverage
+.coverage.*
+
+# Per-user / per-machine config; never commit
+.claude/
+
+# Smoke / debug logs (created ad-hoc)
+*.log
+oai_*.log
+chat_*.log
+todo_*.log
+sec_*.log
+rt_*.log
+
+# Editor / OS noise
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Virtualenvs
+.venv/
+venv/
+env/
+
+# Environment files (never commit secrets)
+.env
+.env.*
+!.env.example
+
+# Worktree scratch
+.claude/worktrees/
